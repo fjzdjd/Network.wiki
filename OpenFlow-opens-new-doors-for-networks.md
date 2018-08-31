@@ -34,12 +34,12 @@ OpenFlow is a type of communication protocol that provides access to the forward
 ![](http://www.fiber-optic-cable-sale.com/wp-content/uploads/2017/02/openflow.png)
 
 ## What Benefits Will OpenFlow-Based SDN Bring to Network?
-Point 1, SDN controller can get centralized control of OpenFlow-enabled devices from any vendors instead of managing the devices from different vendors separately.
-Point 2, OpenFlow-based SDN provides a flexible network automation and management architecture, and can develop a variety of automated network management tools to replace the current manual operation which greatly reduces the complexity.
-Point 3, SDN increases higher rates of business innovation and allows IT network operators to meet specific business needs and variable user needs in real time by explicitly programming or reprogramming the network.
-Point 4, SDN enables IT to define the configuration network and develop management policies at a higher level and distributes the information to the network infrastructure through OpenFlow, which has increased the network reliability and security.
-Point 5, OpenFlow’s flow control model allows IT to deploy network policies at a granular level which is a higher abstraction and automated deployment level including session-level, user-level, device-level and application-level.
-Point 6, through centralized network control and network application status information, SDN can provide better dynamic user experience.
+* Point 1, SDN controller can get centralized control of OpenFlow-enabled devices from any vendors instead of managing the devices from different vendors separately.
+* Point 2, OpenFlow-based SDN provides a flexible network automation and management architecture, and can develop a variety of automated network management tools to replace the current manual operation which greatly reduces the complexity.
+* Point 3, SDN increases higher rates of business innovation and allows IT network operators to meet specific business needs and variable user needs in real time by explicitly programming or reprogramming the network.
+* Point 4, SDN enables IT to define the configuration network and develop management policies at a higher level and distributes the information to the network infrastructure through OpenFlow, which has increased the network reliability and security.
+* Point 5, OpenFlow’s flow control model allows IT to deploy network policies at a granular level which is a higher abstraction and automated deployment level including session-level, user-level, device-level and application-level.
+* Point 6, through centralized network control and network application status information, SDN can provide better dynamic user experience.
 
 ## OpenFlow skepticism
 Indeed, there is still some caution in the industry regarding OpenFlow despite its growing momentum. And Avaya believes its switches can do the same things OpenFlow can do just by integrating programmable network processors. There's also the sticky issue of security, especially when opening up the forwarding tables of multiple switches from multiple vendors.
